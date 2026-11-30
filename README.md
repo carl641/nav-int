@@ -1,6 +1,6 @@
 # Navigator International — static HTML site
 
-Plain HTML/CSS/JS rebuild of the Lovable (React/TanStack) site. No build step: open `index.html` or upload this folder to any web host.
+Plain HTML/CSS/JS rebuild of the Lovable (React/TanStack) site, served by GitHub Pages at https://carl641.github.io/nav-int/. No build step. The original Lovable project source is kept in `lovable/` for reference.
 
 - `*.html` — one file per page (header and footer are repeated in each file; edit all pages when changing them)
 - `css/styles.css` — all styles; brand colors are CSS variables at the top
